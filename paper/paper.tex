@@ -1,0 +1,54 @@
+\documentclass[10pt,conference]{IEEEtran}
+\IEEEoverridecommandlockouts
+\usepackage{cite}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{amssymb}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{mathtools}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{balance}
+\usepackage{xcolor}
+\usepackage{url}
+\usepackage[hidelinks]{hyperref}
+
+% Address of the public repository with the programs and data.
+% Change it here if the repository has a different name.
+\newcommand{\repourl}{https://github.com/RaresBares/johnson-metric-dimension}
+
+\input{macros/defs}
+
+\hypersetup{
+  pdftitle={The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1},
+  pdfauthor={Rares Sahleanu}
+}
+
+\begin{document}
+
+\title{The Metric Dimension of the Johnson Graph $J(2k,k)$ Is Not Always $k+1$}
+
+\author{%
+    \IEEEauthorblockN{Rares Sahleanu}\\[0.0cm]
+    \IEEEauthorblockA{\em ETH Zurich, Switzerland; email: rsahleanu@ethz.ch}
+    \thanks{The programs and data for this paper are available at \url{\repourl}.}
+}
+\maketitle
+
+\input{./src/0-abstract.tex}
+\input{./src/1-introduction.tex}
+\input{./src/2-reformulation.tex}
+\input{./src/3-resolving-set.tex}
+\input{./src/4-remarks.tex}
+\input{./src/5-conclusions.tex}
+
+\balance
+
+\bibliographystyle{IEEEtran}
+\bibliography{bib/bibliography}
+
+\par\medskip
+\noindent{\footnotesize\emph{AI assistance has been used in the preparation of this work.}}
+
+\end{document}

@@ -1,0 +1,52 @@
+\section{Introduction}
+\label{sec:introduction}
+
+Let $G$ be a finite connected graph. For two vertices $u$ and $v$, the distance $d(u,v)$ is the number of edges on a shortest path from $u$ to $v$.
+%
+A set $R$ of vertices is called a \emph{resolving set} of $G$ if for every two distinct vertices $u$ and $v$ there is a vertex $r\in R$ with $d(u,r)\neq d(v,r)$. In other words, each vertex is identified by the list of its distances to the elements of $R$. The elements of $R$ are often called \emph{landmarks}.
+%
+The \emph{metric dimension} $\beta(G)$ is the smallest size of a resolving set of $G$. This parameter was introduced independently by Slater~\cite{slater75} and by Harary and Melter~\cite{harary76}; we refer to~\cite{bailey11} for a survey.
+
+\subsection{Johnson Graphs}
+
+For integers $n\ge 2k\ge 2$, we write $[n]=\{0,1,\dots,n-1\}$. The \emph{Johnson graph} $J(n,k)$ has the $k$-element subsets of $[n]$ as its vertices. Two vertices are adjacent if they have exactly $k-1$ elements in common. It is well known that the distance between two vertices $S$ and $A$ of $J(n,k)$ is
+\begin{equation}\label{eq:dist}
+d(S,A)=k-\abs{S\cap A}.
+\end{equation}
+Hence, the distance from a vertex $S$ to a landmark $A$ only depends on the number of elements that $S$ and $A$ share.
+
+\subsection{Problem Statement}
+
+Resolving sets of Johnson graphs and Kneser graphs were studied by Bailey, C\'aceres, Garijo, Gonz\'alez, M\'arquez, Meagher, and Puertas~\cite{bailey13}. In the final remarks of~\cite{bailey13}, the authors report the results of computer searches. For the graphs $J(2k,k)$, they observed that the metric dimension was $k+1$ in the cases they computed, and they conjectured that this is the exact value in general.
+
+\begin{conj}[Bailey et al.~\cite{bailey13}]\label{conj:bailey}
+For every integer $k\ge 2$,
+\begin{equation}\label{eq:conj}
+\beta\bigl(J(2k,k)\bigr)=k+1.
+\end{equation}
+\end{conj}
+
+By~\eqref{eq:dist}, we can restate this conjecture without graph theory. Let us say that a family $A_1,\dots,A_r$ of $k$-element subsets of $[2k]$ is \emph{identifying} if every $k$-element subset $S$ of $[2k]$ is determined by the $r$ numbers
+\[
+\abs{S\cap A_1},\ \abs{S\cap A_2},\ \dots,\ \abs{S\cap A_r}.
+\]
+An identifying family is the same as a resolving set of $J(2k,k)$. Conjecture~\ref{conj:bailey} therefore consists of two claims for every $k\ge 2$:
+\begin{enumerate}
+\item[(C1)] there is an identifying family with $r=k+1$ sets;
+\item[(C2)] there is no identifying family with $r=k$ sets.
+\end{enumerate}
+The problem studied in this note is whether claim (C2) is true for all $k$. To disprove the conjecture, it is enough to find a single value of $k$ and an identifying family of $k$ sets.
+
+\subsection{Contribution}
+
+We show that claim (C2), and hence Conjecture~\ref{conj:bailey}, is false for $k=15$.
+
+\begin{thm}\label{thm:main}
+The $15$ sets listed in Table~\ref{tab:sets} form a resolving set of the Johnson graph $J(30,15)$. Consequently,
+\[
+\beta\bigl(J(30,15)\bigr)\le 15,
+\]
+and Conjecture~\ref{conj:bailey} fails for $k=15$.
+\end{thm}
+
+The proof has two parts. In Section~\ref{sec:reformulation}, we show that the resolving property is equivalent to a simple condition on an integer matrix (Lemma~\ref{lem:kernel}). In Section~\ref{sec:resolving-set}, we present the resolving set and explain how the matrix condition was verified by computer. Section~\ref{sec:remarks} contains remarks on small cases, on lower bounds, and on open questions.

@@ -1,0 +1,49 @@
+# Citation metadata (Citation File Format, https://citation-file-format.github.io/).
+# GitHub shows a "Cite this repository" button based on this file.
+# After the first Zenodo release, add the DOI in the two places marked below.
+cff-version: 1.2.0
+message: "If you use this work, please cite the paper given under 'preferred-citation'."
+title: "The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1"
+abstract: >-
+  A set of vertices of a graph is called resolving if every vertex of the graph is identified by
+  its distances to the vertices in the set. The metric dimension of a graph is the smallest size
+  of a resolving set. Bailey et al. conjectured, based on computer searches, that the metric
+  dimension of the Johnson graph J(2k,k) equals k+1. We show that this conjecture is false for
+  k=15: we give an explicit resolving set of size 15 for J(30,15), whereas the conjecture predicts
+  16. For the proof, we translate the resolving property into a statement about a 16 x 30 integer
+  matrix, namely that its kernel contains no nonzero vector with entries in {-1,0,1}. We confirm
+  this statement with three independent and exact computer checks. All programs are publicly
+  available.
+authors:
+  - family-names: Sahleanu
+    given-names: Rares
+    email: rsahleanu@ethz.ch
+    affiliation: "ETH Zurich"
+keywords:
+  - "metric dimension"
+  - "resolving set"
+  - "Johnson graph"
+  - "coin weighing"
+  - "detecting matrix"
+  - "counterexample"
+  - "combinatorics"
+license:
+  - CC-BY-4.0
+  - MIT
+version: "1.0.0"
+date-released: "2026-12-04"
+repository-code: "https://github.com/RaresBares/johnson-metric-dimension"
+# doi: 10.5281/zenodo.XXXXXXX
+preferred-citation:
+  type: generic
+  title: "The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1"
+  authors:
+    - family-names: Sahleanu
+      given-names: Rares
+      email: rsahleanu@ethz.ch
+      affiliation: "ETH Zurich"
+  year: 2026
+  month: 12
+  notes: "Preprint with verification programs and data"
+  url: "https://github.com/RaresBares/johnson-metric-dimension"
+  # doi: 10.5281/zenodo.XXXXXXX

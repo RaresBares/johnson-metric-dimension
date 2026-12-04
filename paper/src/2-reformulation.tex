@@ -1,0 +1,24 @@
+\section{From Resolving Sets to a Matrix Condition}
+\label{sec:reformulation}
+
+For a set $A\subseteq[n]$, let $\ind{A}\in\{0,1\}^n$ denote its indicator vector: the $i$th entry of $\ind{A}$ is $1$ if $i\in A$ and $0$ otherwise. We write $\ip{x}{y}$ for the standard inner product of two vectors $x,y\in\Z^n$. With this notation, $\ip{\ind{S}}{\ind{A}}=\abs{S\cap A}$.
+
+\begin{lem}\label{lem:kernel}
+Let $n=2k$, and let $A_1,\dots,A_r$ be vertices of $J(2k,k)$. Let $M$ be the $(r+1)\times n$ integer matrix whose rows are the all-ones vector $\ind{[n]}$ and the indicator vectors $\ind{A_1},\dots,\ind{A_r}$. Then the following two statements are equivalent:
+\begin{enumerate}
+\item The set $\{A_1,\dots,A_r\}$ is a resolving set of $J(2k,k)$.
+\item There is no nonzero vector $x\in\tern^n$ with $Mx=0$.
+\end{enumerate}
+\end{lem}
+
+\begin{proof}
+We show that statement~1 fails if and only if statement~2 fails.
+
+First, assume that the set is not resolving. Then there are two distinct vertices $S$ and $T$ that have the same distance to every $A_j$. Define $x=\ind{S}-\ind{T}$. This vector has entries in $\tern$, and it is nonzero because $S\neq T$. Since $\abs{S}=\abs{T}=k$, we have $\ip{\ind{[n]}}{x}=\abs{S}-\abs{T}=0$. By~\eqref{eq:dist}, equal distances mean $\abs{S\cap A_j}=\abs{T\cap A_j}$, so $\ip{\ind{A_j}}{x}=0$ for all $j$. Hence $Mx=0$.
+
+Conversely, assume that $x\in\tern^n$ is nonzero and $Mx=0$. Let $P=\{i: x_i=1\}$ and $N=\{i: x_i=-1\}$. The first row of $M$ gives $\abs{P}=\abs{N}$; we call this number $t$. We have $t\ge 1$ because $x\neq 0$, and $t\le k$ because $P$ and $N$ are disjoint subsets of $[n]$ and $n=2k$. The set $[n]\setminus(P\cup N)$ has $2k-2t\ge k-t$ elements, so we can choose a subset $C$ of it with $\abs{C}=k-t$. Now $S=P\cup C$ and $T=N\cup C$ are two distinct $k$-element subsets of $[n]$ with $\ind{S}-\ind{T}=x$. The remaining rows of $M$ give $\abs{S\cap A_j}=\abs{T\cap A_j}$ for all $j$. By~\eqref{eq:dist}, the vertices $S$ and $T$ have the same distance to every $A_j$, so the set is not resolving.
+\end{proof}
+
+\begin{rem}[Coin weighing]\label{rem:coin}
+Lemma~\ref{lem:kernel} is the usual link between the metric dimension and coin-weighing problems. A $0/1$ matrix $M$ that satisfies statement~2 is called a \emph{detecting matrix}: the product $My$ determines every vector $y\in\{0,1\}^n$ uniquely. Detecting matrices were studied by Erd\H{o}s and R\'enyi~\cite{erdos63} and by Lindstr\"om~\cite{lindstrom64}, who showed that the number of columns can be much larger than the number of rows. The same link is known for hypercubes~\cite{sebo04}. In our setting, there is one additional requirement: every row $\ind{A_j}$ must contain exactly $k$ ones.
+\end{rem}

@@ -1,0 +1,32 @@
+\section{Remarks and Open Questions}
+\label{sec:remarks}
+
+\begin{rem}[Small cases]\label{rem:small}
+We ran an exhaustive computer search for $2\le k\le 5$. To reduce the search space, we fixed the first landmark (this is allowed because $J(2k,k)$ is vertex-transitive), and we used only one set from each pair of complementary sets (a set and its complement give the same information). The search shows that $J(2k,k)$ has no resolving set of size $k$ but has a resolving set of size $k+1$. Hence Conjecture~\ref{conj:bailey} holds for $2\le k\le 5$, in agreement with the observations in~\cite{bailey13}.
+\end{rem}
+
+\begin{rem}[Lower bound]\label{rem:lower}
+The distances from a vertex of $J(2k,k)$ to $r$ landmarks form a vector in $\{0,\dots,k\}^r$. Different vertices need different vectors, so every resolving set of size $r$ satisfies
+\[
+(k+1)^r\ge\binom{2k}{k}.
+\]
+For $k=15$, this gives $r\ge 7$, and therefore
+\[
+7\le\beta\bigl(J(30,15)\bigr)\le 15.
+\]
+We did not try to determine the exact value.
+\end{rem}
+
+\begin{rem}[Open questions]\label{rem:open}
+Several questions remain open.
+\begin{enumerate}
+\item What is the smallest $k$ for which Conjecture~\ref{conj:bailey} fails? By Remark~\ref{rem:small} and Theorem~\ref{thm:main}, this value lies between $6$ and $15$.
+\item Does claim (C2) fail for every $k\ge 15$?
+\item How fast does $\beta(J(2k,k))$ grow? The counting bound in Remark~\ref{rem:lower} is of order $k/\log k$. The analogy with coin-weighing problems~\cite{erdos63,lindstrom64} suggests that $\beta(J(2k,k))$ grows more slowly than any constant multiple of $k$. We do not prove this here.
+\end{enumerate}
+For recent work on the metric dimension of Johnson graphs $J(n,k)$, see also~\cite{drera26}.
+\end{rem}
+
+\begin{rem}[Reproducibility]\label{rem:repro}
+The list of sets, the three verification programs, and the search program for small $k$ are available at \url{\repourl}. On a standard laptop, the direct enumeration takes a few seconds and needs about $2.5$\,GB of memory, the meet-in-the-middle check takes less than one minute, and the certificate check takes less than one second.
+\end{rem}

@@ -1,0 +1,30 @@
+{
+  "title": "The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1",
+  "description": "<p>A set of vertices of a graph is called resolving if every vertex of the graph is identified by its distances to the vertices in the set. The metric dimension of a graph is the smallest size of a resolving set. Bailey et al. conjectured, based on computer searches, that the metric dimension of the Johnson graph J(2k,k) equals k+1. We show that this conjecture is false for k=15: we give an explicit resolving set of size 15 for J(30,15), whereas the conjecture predicts 16. For the proof, we translate the resolving property into a statement about a 16 x 30 integer matrix, namely that its kernel contains no nonzero vector with entries in {-1,0,1}. We confirm this statement with three independent and exact computer checks. All programs are publicly available.</p><p>This record contains the paper (paper.pdf), its LaTeX source, and all verification programs and data.</p>",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Sahleanu, Rares",
+      "affiliation": "ETH Zurich"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "language": "eng",
+  "keywords": [
+    "metric dimension",
+    "resolving set",
+    "Johnson graph",
+    "coin weighing",
+    "detecting matrix",
+    "counterexample",
+    "combinatorics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.ejc.2012.10.008",
+      "relation": "references"
+    }
+  ]
+}
