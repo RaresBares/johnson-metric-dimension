@@ -1,6 +1,5 @@
 # Citation metadata (Citation File Format, https://citation-file-format.github.io/).
 # GitHub shows a "Cite this repository" button based on this file.
-# After the first Zenodo release, add the DOI in the two places marked below.
 cff-version: 1.2.0
 message: "If you use this work, please cite the paper given under 'preferred-citation'."
 title: "The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1"
@@ -33,7 +32,7 @@ license:
 version: "1.0.0"
 date-released: "2026-12-04"
 repository-code: "https://github.com/RaresBares/johnson-metric-dimension"
-# doi: 10.5281/zenodo.XXXXXXX
+doi: 10.5281/zenodo.24832035
 preferred-citation:
   type: generic
   title: "The Metric Dimension of the Johnson Graph J(2k,k) Is Not Always k+1"
@@ -46,4 +45,6 @@ preferred-citation:
   month: 12
   notes: "Preprint with verification programs and data"
   url: "https://github.com/RaresBares/johnson-metric-dimension"
-  # doi: 10.5281/zenodo.XXXXXXX
+  doi: 10.5281/zenodo.24832035
+  publisher:
+    name: Zenodo

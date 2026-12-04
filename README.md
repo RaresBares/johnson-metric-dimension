@@ -2,9 +2,7 @@
 
 **Author:** Rares Sahleanu, ETH Zurich (<rsahleanu@ethz.ch>)
 
-<!-- After the first Zenodo release, replace XXXXXXX by the Zenodo record number and remove these comment marks:
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
--->
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24832035.svg)](https://doi.org/10.5281/zenodo.24832035)
 
 This repository contains a short paper, its LaTeX source, and all programs and data needed to check the result.
 
@@ -81,7 +79,8 @@ make
 
 ## How to cite
 
-Please cite the paper. After the first release on Zenodo, a DOI is available; until then, cite the repository URL.
+Please cite the paper. It is archived on Zenodo. The DOI [10.5281/zenodo.24832035](https://doi.org/10.5281/zenodo.24832035)
+always points to the latest version; version 1.0.0 has the DOI [10.5281/zenodo.24832036](https://doi.org/10.5281/zenodo.24832036).
 
 ```bibtex
 @misc{sahleanu2026johnson,
@@ -89,8 +88,8 @@ Please cite the paper. After the first release on Zenodo, a DOI is available; un
   title     = {The Metric Dimension of the {J}ohnson Graph {$J(2k,k)$} Is Not Always {$k+1$}},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.XXXXXXX},
-  url       = {https://doi.org/10.5281/zenodo.XXXXXXX}
+  doi       = {10.5281/zenodo.24832035},
+  url       = {https://doi.org/10.5281/zenodo.24832035}
 }
 ```
 
